@@ -416,6 +416,10 @@
                     "title": "Live",
                     "children": [
                       {
+                        "title": "stripchats.io",
+                        "url": "https://zh.stripchats.io/"
+                      },
+                      {
                         "title": "Stripchat",
                         "url": "https://zh.stripchat.com/"
                       },

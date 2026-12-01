@@ -302,6 +302,18 @@
                 "title": "网站",
                 "children": [
                   {
+                    "title": "网易邮箱",
+                    "url": "https://mail.163.com/"
+                  },
+                  {
+                    "title": "DeepSeek",
+                    "url": "https://chat.deepseek.com/"
+                  },
+                  {
+                    "title": "ChatGPT",
+                    "url": "https://chatgpt.com/"
+                  },
+                  {
                     "title": "Z-Library",
                     "url": "https://zh.z-lib.sk/"
                   },
@@ -324,6 +336,14 @@
                   {
                     "title": "金荣中国",
                     "url": "https://www.jrjr.com/"
+                  },
+                  {
+                    "title": "Grok",
+                    "url": "https://grok.com/"
+                  },
+                  {
+                    "title": "Poe",
+                    "url": "https://poe.com/"
                   }
                 ]
               },
@@ -444,33 +464,12 @@
         ]
       },
       {
-        "title": "助手",
+        "title": "常用",
         "children": [
-          {
-            "title": "DeepSeek",
-            "url": "https://chat.deepseek.com/"
-          },
           {
             "title": "豆包助手",
             "url": "https://www.doubao.com/"
           },
-          {
-            "title": "ChatGPT",
-            "url": "https://chatgpt.com/"
-          },
-          {
-            "title": "Grok",
-            "url": "https://grok.com/"
-          },
-          {
-            "title": "Poe",
-            "url": "https://poe.com/"
-          }
-        ]
-      },
-      {
-        "title": "常用",
-        "children": [
           {
             "title": "抖音视频",
             "url": "https://www.douyin.com/?recommend=1"
@@ -486,10 +485,6 @@
           {
             "title": "华视影院",
             "url": "https://huavod.com/label/rank.html"
-          },
-          {
-            "title": "网易邮箱",
-            "url": "https://mail.163.com/"
           },
           {
             "title": "Google",

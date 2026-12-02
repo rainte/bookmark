@@ -7,6 +7,177 @@
         "title": "书签",
         "children": [
           {
+            "title": "资料",
+            "children": [
+              {
+                "title": "网站",
+                "children": [
+                  {
+                    "title": "网易邮箱",
+                    "url": "https://mail.163.com/"
+                  },
+                  {
+                    "title": "Z-Library",
+                    "url": "https://zh.z-lib.sk/"
+                  },
+                  {
+                    "title": "虎扑社区",
+                    "url": "https://bbs.hupu.com/"
+                  },
+                  {
+                    "title": "AvaTrade",
+                    "url": "https://www.avatrade-pro.asia/"
+                  },
+                  {
+                    "title": "福汇FXCM",
+                    "url": "https://www.fxcmofficial.com/"
+                  },
+                  {
+                    "title": "万洲金业",
+                    "url": "https://www.wzg.com/"
+                  },
+                  {
+                    "title": "金荣中国",
+                    "url": "https://www.jrjr.com/"
+                  }
+                ]
+              },
+              {
+                "title": "助手",
+                "children": [
+                  {
+                    "title": "DeepSeek",
+                    "url": "https://chat.deepseek.com/"
+                  },
+                  {
+                    "title": "ChatGPT",
+                    "url": "https://chatgpt.com/"
+                  },
+                  {
+                    "title": "Grok",
+                    "url": "https://grok.com/"
+                  },
+                  {
+                    "title": "Poe",
+                    "url": "https://poe.com/"
+                  }
+                ]
+              },
+              {
+                "title": "政府",
+                "children": [
+                  {
+                    "title": "平度政务",
+                    "url": "http://www.pingdu.gov.cn/"
+                  },
+                  {
+                    "title": "上海政府",
+                    "url": "https://www.shanghai.gov.cn/"
+                  },
+                  {
+                    "title": "上海市民",
+                    "url": "https://www.962222.net/"
+                  },
+                  {
+                    "title": "上海住房",
+                    "url": "https://www.shzfgjj.cn/"
+                  },
+                  {
+                    "title": "中国企业",
+                    "url": "https://www.gsxt.gov.cn/"
+                  },
+                  {
+                    "title": "中国征信",
+                    "url": "https://ipcrs.pbccrc.org.cn/"
+                  }
+                ]
+              },
+              {
+                "title": "嘿呦",
+                "children": [
+                  {
+                    "title": "91",
+                    "url": "https://91p676.com/"
+                  },
+                  {
+                    "title": "Kan",
+                    "url": "https://v1.kanav.cfd/"
+                  },
+                  {
+                    "title": "Live",
+                    "children": [
+                      {
+                        "title": "Stripchat",
+                        "url": "https://zh.stripchat.com/"
+                      },
+                      {
+                        "title": "Stripchats",
+                        "url": "https://zh.stripchats.io/"
+                      },
+                      {
+                        "title": "Cambaddies",
+                        "url": "https://zh.cambaddies.com/"
+                      },
+                      {
+                        "title": "Wildhardcore",
+                        "url": "https://zh.wildhardcore.com/"
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Porn",
+                    "children": [
+                      {
+                        "title": "PornPics",
+                        "url": "https://www.pornpics.com/zh/"
+                      },
+                      {
+                        "title": "种子搜",
+                        "url": "https://zhongziso.com/"
+                      },
+                      {
+                        "title": "KanAV",
+                        "url": "https://kanav.ad/"
+                      },
+                      {
+                        "title": "国产区",
+                        "url": "https://95da.com/"
+                      },
+                      {
+                        "title": "91PORN",
+                        "url": "https://dizhi33.github.io/"
+                      },
+                      {
+                        "title": "黄桃短剧",
+                        "url": "https://huangdoudj.github.io/"
+                      },
+                      {
+                        "title": "黄果剧场",
+                        "url": "https://huangguo-publish.com/"
+                      },
+                      {
+                        "title": "海角社区",
+                        "url": "https://haijiao.com/"
+                      },
+                      {
+                        "title": "FreePorn",
+                        "url": "https://www.fpo.xxx/"
+                      },
+                      {
+                        "title": "xHamster",
+                        "url": "https://tw.xhamster.com/"
+                      },
+                      {
+                        "title": "ThePornlinks",
+                        "url": "https://nl.thepornlinks.com/"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
             "title": "本地",
             "children": [
               {
@@ -290,172 +461,6 @@
                   {
                     "title": "阿里云盘",
                     "url": "https://www.aliyundrive.com/drive/home"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "title": "资料",
-            "children": [
-              {
-                "title": "网站",
-                "children": [
-                  {
-                    "title": "网易邮箱",
-                    "url": "https://mail.163.com/"
-                  },
-                  {
-                    "title": "DeepSeek",
-                    "url": "https://chat.deepseek.com/"
-                  },
-                  {
-                    "title": "ChatGPT",
-                    "url": "https://chatgpt.com/"
-                  },
-                  {
-                    "title": "Z-Library",
-                    "url": "https://zh.z-lib.sk/"
-                  },
-                  {
-                    "title": "虎扑社区",
-                    "url": "https://bbs.hupu.com/"
-                  },
-                  {
-                    "title": "AvaTrade",
-                    "url": "https://www.avatrade-pro.asia/"
-                  },
-                  {
-                    "title": "福汇FXCM",
-                    "url": "https://www.fxcmofficial.com/"
-                  },
-                  {
-                    "title": "万洲金业",
-                    "url": "https://www.wzg.com/"
-                  },
-                  {
-                    "title": "金荣中国",
-                    "url": "https://www.jrjr.com/"
-                  },
-                  {
-                    "title": "Grok",
-                    "url": "https://grok.com/"
-                  },
-                  {
-                    "title": "Poe",
-                    "url": "https://poe.com/"
-                  }
-                ]
-              },
-              {
-                "title": "政府",
-                "children": [
-                  {
-                    "title": "平度政务",
-                    "url": "http://www.pingdu.gov.cn/"
-                  },
-                  {
-                    "title": "上海政府",
-                    "url": "https://www.shanghai.gov.cn/"
-                  },
-                  {
-                    "title": "上海市民",
-                    "url": "https://www.962222.net/"
-                  },
-                  {
-                    "title": "上海住房",
-                    "url": "https://www.shzfgjj.cn/"
-                  },
-                  {
-                    "title": "中国企业",
-                    "url": "https://www.gsxt.gov.cn/"
-                  },
-                  {
-                    "title": "中国征信",
-                    "url": "https://ipcrs.pbccrc.org.cn/"
-                  }
-                ]
-              },
-              {
-                "title": "嘿呦",
-                "children": [
-                  {
-                    "title": "91",
-                    "url": "https://91p676.com/"
-                  },
-                  {
-                    "title": "Kan",
-                    "url": "https://v1.kanav.cfd/"
-                  },
-                  {
-                    "title": "Live",
-                    "children": [
-                      {
-                        "title": "Stripchat",
-                        "url": "https://zh.stripchat.com/"
-                      },
-                      {
-                        "title": "Stripchats",
-                        "url": "https://zh.stripchats.io/"
-                      },
-                      {
-                        "title": "Cambaddies",
-                        "url": "https://zh.cambaddies.com/"
-                      },
-                      {
-                        "title": "Wildhardcore",
-                        "url": "https://zh.wildhardcore.com/"
-                      }
-                    ]
-                  },
-                  {
-                    "title": "Porn",
-                    "children": [
-                      {
-                        "title": "PornPics",
-                        "url": "https://www.pornpics.com/zh/"
-                      },
-                      {
-                        "title": "种子搜",
-                        "url": "https://zhongziso.com/"
-                      },
-                      {
-                        "title": "KanAV",
-                        "url": "https://kanav.ad/"
-                      },
-                      {
-                        "title": "国产区",
-                        "url": "https://95da.com/"
-                      },
-                      {
-                        "title": "91PORN",
-                        "url": "https://dizhi33.github.io/"
-                      },
-                      {
-                        "title": "黄桃短剧",
-                        "url": "https://huangdoudj.github.io/"
-                      },
-                      {
-                        "title": "黄果剧场",
-                        "url": "https://huangguo-publish.com/"
-                      },
-                      {
-                        "title": "海角社区",
-                        "url": "https://haijiao.com/"
-                      },
-                      {
-                        "title": "FreePorn",
-                        "url": "https://www.fpo.xxx/"
-                      },
-                      {
-                        "title": "xHamster",
-                        "url": "https://tw.xhamster.com/"
-                      },
-                      {
-                        "title": "ThePornlinks",
-                        "url": "https://nl.thepornlinks.com/"
-                      }
-                    ]
                   }
                 ]
               }

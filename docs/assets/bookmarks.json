@@ -13,8 +13,16 @@
                 "title": "网站",
                 "children": [
                   {
+                    "title": "华视影院",
+                    "url": "https://huavod.com/label/rank.html"
+                  },
+                  {
                     "title": "网易邮箱",
                     "url": "https://mail.163.com/"
+                  },
+                  {
+                    "title": "阿里云盘",
+                    "url": "https://www.aliyundrive.com/drive/home"
                   },
                   {
                     "title": "Z-Library",
@@ -461,10 +469,6 @@
                   {
                     "title": "奶牛快传",
                     "url": "https://cowtransfer.com/"
-                  },
-                  {
-                    "title": "阿里云盘",
-                    "url": "https://www.aliyundrive.com/drive/home"
                   }
                 ]
               }
@@ -486,10 +490,6 @@
           {
             "title": "虎牙订阅",
             "url": "https://www.huya.com/myfollow"
-          },
-          {
-            "title": "华视影院",
-            "url": "https://huavod.com/label/rank.html"
           },
           {
             "title": "Google",

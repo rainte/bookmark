@@ -46,6 +46,10 @@
                 "title": "助手",
                 "children": [
                   {
+                    "title": "豆包助手",
+                    "url": "https://www.doubao.com/"
+                  },
+                  {
                     "title": "DeepSeek",
                     "url": "https://chat.deepseek.com/"
                   },
@@ -471,10 +475,6 @@
       {
         "title": "常用",
         "children": [
-          {
-            "title": "豆包助手",
-            "url": "https://www.doubao.com/"
-          },
           {
             "title": "抖音视频",
             "url": "https://www.douyin.com/?recommend=1"
